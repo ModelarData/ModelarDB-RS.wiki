@@ -12,6 +12,8 @@ This page includes suggestions, ideas and discussions regarding the current and 
 
 # Tracing
 
+- For future logging, use the event! macro to send an event to the tracer, as outlined in [Shorthand Macros](https://docs.rs/tracing/0.1.35/tracing/#shorthand-macros).
+
 - The suggested choice according to the [tracing](https://crates.io/crates/tracing) documentation, is to use the  
 #[instrument] macro on the entire async function when applying tracing to asynchronous code to avoid faulty messages. Aside from the prominent issues arising through this method due to some of the external crates, the overhead of applying tracing to entire functions should be considered. The creation of spans should be limited to parts of the code that are deemed necessary to trace, whether that be metrics or debugging, to avoid generating excessive tracing and bottlenecking the system.
 
