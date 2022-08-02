@@ -17,14 +17,14 @@ When uncompressed data is compressed, it is returned to the storage engine for f
 
 | **Column**      | **Type**                                                                                           | **Description**                                                                                 |
 |---------------|----------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------|
-| model_type_id | u8                                                                                                 | The ID of the model used  to compress the segment.                                              |
-| timestamps    | [u8]                                                                                               | Compressed collection of the  timestamps in the segment, used to support irregular time series. |
+| model_type_id | [UInt8](https://docs.rs/arrow/latest/arrow/datatypes/struct.UInt8Type.html)                                                                                              | The ID of the model used  to compress the segment.                                              |
+| timestamps    | [Binary](https://docs.rs/arrow/latest/arrow/array/type.BinaryArray.html)                                                                                              | Compressed collection of the  timestamps in the segment, used to support irregular time series. |
 | start_time    | [ArrowTimestamp](https://github.com/ModelarData/MiniModelarDB/blob/master/server/src/types.rs#L33) | First timestamp in the compressed segment.                                                      |
 | end_time      | [ArrowTimestamp](https://github.com/ModelarData/MiniModelarDB/blob/master/server/src/types.rs#L33) | Last timestamp in the compressed segment.                                                       |
-| values        | [u8]                                                                                               | Compressed collection of the values in the segment.                                             |
+| values        | [Binary](https://docs.rs/arrow/latest/arrow/array/type.BinaryArray.html)                                                                                               | Compressed collection of the values in the segment.                                             |
 | min_value     | [ArrowValue](https://github.com/ModelarData/MiniModelarDB/blob/master/server/src/types.rs#L41)     | Minimum value in the compressed segment.                                                        |
 | max_value     | [ArrowValue](https://github.com/ModelarData/MiniModelarDB/blob/master/server/src/types.rs#L41)     | Maximum value in the compressed segment.                                                        |
-| error         | f32                                                                                                   | Value describing the difference between the actual data and the compressed data.                |
+| error         | [Float32](https://docs.rs/arrow/latest/arrow/datatypes/struct.Float32Type.html)                                                                                                   | Value describing the difference between the actual data and the compressed data.                |
 
 ## References
 - https://danluu.com/file-consistency/
