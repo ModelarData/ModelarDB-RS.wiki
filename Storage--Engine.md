@@ -24,7 +24,7 @@ When uncompressed data is compressed, it is returned to the storage engine for f
 | values        | [u8]                                                                                               | Compressed collection of the values in the segment.                                             |
 | min_value     | [ArrowValue](https://github.com/ModelarData/MiniModelarDB/blob/master/server/src/types.rs#L41)     | Minimum value in the compressed segment.                                                        |
 | max_value     | [ArrowValue](https://github.com/ModelarData/MiniModelarDB/blob/master/server/src/types.rs#L41)     | Maximum value in the compressed segment.                                                        |
-| error         |                                                                                                    | Value describing the difference between the actual data and the compressed data.                |
+| error         | f32                                                                                                   | Value describing the difference between the actual data and the compressed data.                |
 
 ## References
 - https://danluu.com/file-consistency/
