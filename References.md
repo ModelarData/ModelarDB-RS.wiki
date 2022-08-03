@@ -36,6 +36,12 @@
 - https://danluu.com/filesystem-errors/
 - https://danluu.com/deconstruct-files/
 - https://wiki.postgresql.org/wiki/Fsync_Errors
+- https://www.p99conf.io/2022/08/02/async-rust-in-practice-performance-pitfalls-profiling/
+- https://thenewstack.io/using-rustlangs-async-tokio-runtime-for-cpu-bound-tasks/
+
+### Open-Source Projects
+- https://github.com/influxdata/influxdb_iox/tree/main/docs
+- https://github.com/cnosdb/cnosdb/tree/main/docs
 
 ### ModelarDB Research Project
 - https://github.com/skejserjensen/ModelarDB
