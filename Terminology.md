@@ -33,6 +33,8 @@ _unsafe_: code marked with the unsafe keyword can perform operations the compile
 
 
 # Rust – Relevant Libraries
+_evcxr_repl_: a Rust REPL. 
+
 _arrow_: implementation of the Apache Arrow in-memory format.
 
 _arrow-flight_: implementation of Apache Arrow Flight, a gRPC framework for transferring Apache Arrow data.
@@ -40,6 +42,8 @@ _arrow-flight_: implementation of Apache Arrow Flight, a gRPC framework for tran
 _parquet_: implements support for reading and writing Apache Parquet files.
 
 _datafusion_: a vectorized OLAP SQL query engine implemented using Apache Arrow and Apache Parquet.
+
+_object_store_: uniform API for the local file system and remote object stores.
 
 _tonic_: implementation of gRPC over HTTP/2.
 
