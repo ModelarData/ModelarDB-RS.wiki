@@ -1,13 +1,18 @@
 ## Rust
 ### Books
-- https://doc.rust-lang.org/book/
-- https://doc.rust-lang.org/rust-by-example/
-- https://doc.rust-lang.org/nomicon/
+- https://www.rust-lang.org/learn
+- https://github.com/sger/RustBooks
+- https://rust-unofficial.github.io/patterns/
 
 ### Videos
 - https://www.youtube.com/c/RustVideos
 - https://www.youtube.com/c/JonGjengset
 - https://www.youtube.com/channel/UCUMwY9iS8oMyWDYIe6_RmoA
+
+### Other
+- https://github.com/rust-lang-nursery
+- https://github.com/rust-unofficial
+- https://github.com/awesome-rust-com/awesome-rust
 
 ## DBMS / TSMS Development
 ### Books
