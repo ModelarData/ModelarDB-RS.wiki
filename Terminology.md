@@ -57,8 +57,14 @@ _tracing_: is a logging library for collecting structured logging information.
 
 _proptest_: a library for property-based testing and shrinking.
 
+# ModelarDB (Rust, [Current](https://github.com/ModelarData/ModelarDB-RS)) – Terminology
+_table_: a SQL table that stores relational data as a set of Apache Parquet files with the same schema.
 
-# ModelarDB – Terminology
+_model table_: a SQL table that stores time series as segments in Apache Parquet files and allows users to run any SQL query on reconstructed data points. Aggregates are automatically rewritten to run on segments if possible.
+
+_catalog_: a collection of metadata about the initialized tables and model tables.
+
+# ModelarDB (JVM - [Legacy](https://github.com/ModelarData/ModelarDB)) – Terminology
 _data point_: an id, timestamp, and value.
 
 _time series_: a bounded or unbounded sequence of data points collected at a regular sampling interval.
@@ -84,12 +90,3 @@ _segment generator_: a method for constructing dynamically length segments from 
 _segment view_: a SQL table that allows users to run SQL aggregate queries efficiently on segments using UDAFs.
 
 _data points view_: a SQL table that allows users to run SQL queries on data points reconstructed from segments.
-
-
-
-# MiniModelarDB – Terminology
-_table_: a SQL table that stores relational data as a set of Apache Parquet files with the same schema.
-
-_model table_: a SQL table that stores time series as segments in Apache Parquet files and allows users to run any SQL query on reconstructed data points. Aggregates are automatically rewritten to run on segments if possible.
-
-_catalog_: a collection of metadata about the initialized tables and model tables.
