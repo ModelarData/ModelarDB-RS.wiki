@@ -9,6 +9,9 @@
 - https://www.youtube.com/c/JonGjengset
 - https://www.youtube.com/channel/UCUMwY9iS8oMyWDYIe6_RmoA
 
+### Blogs
+- https://blog.burntsushi.net/unwrap/
+
 ### Other
 - https://github.com/rust-lang-nursery
 - https://github.com/rust-unofficial
@@ -46,6 +49,7 @@
 
 ### Open-Source Projects
 - https://github.com/influxdata/influxdb_iox/tree/main/docs
+- https://github.com/CeresDB/ceresdb/tree/main/docs
 - https://github.com/cnosdb/cnosdb/tree/main/docs
 
 ### ModelarDB Research Project
