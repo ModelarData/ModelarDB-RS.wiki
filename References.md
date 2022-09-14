@@ -21,6 +21,8 @@
 ## DBMS / TSMS Development
 ### Books
 - https://www.databass.dev/
+- https://leanpub.com/how-query-engines-work
+- https://link.springer.com/book/10.1007/978-3-030-33836-7
 
 ### Videos
 - https://db.cs.cmu.edu/seminar2014/
