@@ -3,6 +3,7 @@
 - https://www.rust-lang.org/learn
 - https://github.com/sger/RustBooks
 - https://rust-unofficial.github.io/patterns/
+- https://nnethercote.github.io/perf-book/title-page.html
 
 ### Videos
 - https://www.youtube.com/c/RustVideos
