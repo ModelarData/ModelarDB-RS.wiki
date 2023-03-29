@@ -16,6 +16,9 @@ When either an `Edge` or `Cloud` node has ingested enough data, the compressed d
 ## Metadata
 The above description of the cloud architecture mentions the transfer of metadata between components. This section describes the exact metadata that is passed around the architecture to support the goals of the system. Metadata is used to both ensure that the database schema is consistent across the entire system and to ensure data can be queried efficiently. 
 
+Questions:
+1. If all metadata is in the manager, how do we retrieve the model table metadata during ingestion?
+
 ## Query example
 Finally, we provide an example of how this architecture would handle a single query from a `Client`. The execution order of handling a query is shown in the cloud architecture.
 
